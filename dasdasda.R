@@ -357,6 +357,10 @@ validate_sales_ts <- function(data) {
   
   return(report)
 }
+
+# Zainstaluj mały pakiet pomocniczy, jeśli go nie masz
+if (!requireNamespace("usethis", quietly = TRUE)) install.packages("usethis")
+usethis::use_git_config(user.name = "Pierzyna12", user.email = "jakub.pierzynowski2000@gmail.com")
 usethis::use_git()
 # Po restarcie sesji RStudio wpisz:
 gitcreds::gitcreds_set()
